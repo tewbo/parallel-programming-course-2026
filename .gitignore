@@ -1,0 +1,5 @@
+.idea/
+*.iml
+out/
+deleteme.sql
+my-output*.txt
